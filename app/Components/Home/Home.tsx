@@ -19,11 +19,11 @@ const Home: React.FC = () => {
     },
     {
       icon: <FaLinkedin />,
-      href: "https://www.linkedin.com/in/muhaammad-bilal/",
+      href: "https://www.linkedin.com/in/iambilalusman/",
     },
     {
       icon: <FaGithub />,
-      href: "https://github.com/Bilal742",
+      href: "https://github.com/iambilalusman",
     },
     {
       icon: <FaInstagram />,

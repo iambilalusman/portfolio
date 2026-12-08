@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState } from "react";
@@ -24,77 +25,95 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
 
   return (
     <>
-      <div className="border border-gray-200 rounded-md p-5 hover:bg-gray-50 transition">
+      <div className="w-full min-w-0 overflow-hidden rounded-md border border-gray-200 p-4 transition hover:bg-gray-50 sm:p-5">
 
-        <div className="flex flex-col md:flex-row gap-6">
-
-          {/* Image */}
-          <div className="md:w-80 shrink-0">
+        {/* Image */}
+        <div className="mb-6 w-full md:mb-0">
+          <button
+            type="button"
+            onClick={() => setIsModalOpen(true)}
+            aria-label={`View ${title} project image`}
+            className="block w-full cursor-pointer overflow-hidden rounded-md"
+          >
             <img
               src={image}
               alt={title}
-              onClick={() => setIsModalOpen(true)}
-              className="w-full h-48 object-cover rounded cursor-pointer"
+              className="aspect-video h-auto w-full object-cover transition duration-300 hover:scale-[1.02] md:max-h-64"
             />
-          </div>
+          </button>
+        </div>
 
-          {/* Content */}
-          <div className="flex-1">
+        {/* Content */}
+        <div className="w-full min-w-0">
 
-            <h3 className="text-xl font-semibold text-black">
-              {title}
-            </h3>
+          {/* Title */}
+          <h3 className="break-words text-xl font-semibold text-black sm:text-2xl">
+            {title}
+          </h3>
 
-            <p className="text-gray-600 leading-7 mt-3">
-              {description}
-            </p>
+          {/* Description */}
+          <p className="mt-3 text-base leading-7 text-gray-600 sm:text-lg sm:leading-8">
+            {description}
+          </p>
 
-            {/* Tech Stack */}
-            <div className="flex flex-wrap gap-2 mt-4">
-              {techStack.map((tech, index) => (
-                <span
-                  key={index}
-                  className="text-sm text-gray-500"
-                >
-                  {tech}
-                  {index !== techStack.length - 1 && " • "}
-                </span>
-              ))}
-            </div>
+          {/* Tech Stack */}
+          <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm leading-7 text-gray-500 sm:text-base">
 
-            {/* Links */}
-            <div className="flex gap-3 mt-6 flex-wrap">
-  {liveDemo && (
-    <ProjectButton href={liveDemo}>
-      Live Demo
-    </ProjectButton>
-  )}
-
-  <ProjectButton href={sourceCode}>
-    Source Code
-  </ProjectButton>
-</div>
+            {techStack.map((tech, index) => (
+              <span key={index} className="whitespace-nowrap">
+                {tech}
+                {index !== techStack.length - 1 && (
+                  <span className="ml-2">•</span>
+                )}
+              </span>
+            ))}
 
           </div>
+
+          {/* Buttons */}
+          <div className="mt-6 flex flex-wrap items-center gap-3 sm:gap-4">
+
+            {liveDemo && (
+              <ProjectButton href={liveDemo}>
+                Live Demo
+              </ProjectButton>
+            )}
+
+            <ProjectButton href={sourceCode}>
+              Source Code
+            </ProjectButton>
+
+          </div>
+
         </div>
       </div>
 
-      {/* Modal */}
+      {/* Image Modal */}
       {isModalOpen && (
         <div
-          className="fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-5"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-3 sm:p-5"
           onClick={() => setIsModalOpen(false)}
         >
           <div
-            className="max-w-5xl"
+            className="flex max-h-[90vh] w-full max-w-5xl items-center justify-center"
             onClick={(e) => e.stopPropagation()}
           >
             <img
               src={image}
               alt={title}
-              className="rounded-lg max-h-[90vh]"
+              className="max-h-[85vh] max-w-full rounded-lg object-contain"
             />
           </div>
+
+          {/* Close Button */}
+          <button
+            type="button"
+            onClick={() => setIsModalOpen(false)}
+            aria-label="Close image"
+            className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white text-2xl text-black shadow transition hover:bg-gray-200"
+          >
+            &times;
+          </button>
         </div>
       )}
     </>
