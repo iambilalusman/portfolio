@@ -15,7 +15,7 @@ const Hero = () => {
         {/* Profile Image */}
         <img
           src="/Home_Img/bg.png"
-          alt="Muhammad Bilal"
+          alt="Bilal Usman"
           className="h-24 w-24 rounded-full border border-gray-300 object-cover sm:h-28 sm:w-28 md:h-32 md:w-32"
         />
 
@@ -85,7 +85,7 @@ const Hero = () => {
           {/* Download Resume */}
           <a
             href="/Bilal Usman.pdf"
-            download="Muhammad Bilal _ Developer Portfolio.pdf"
+            download="Bilal Usman.pdf"
             className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-black px-5 py-3 text-sm text-white transition hover:bg-gray-800 sm:w-auto sm:text-base"
           >
             <FontAwesomeIcon icon={faDownload} />

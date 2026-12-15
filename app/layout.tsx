@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("http://localhost:3000"),
-  title: "Bilal",
-  description: "Portfolio of Bilal",
+  title: "Bilal Usman",
+  description: "Portfolio of Bilal Usman",
 
   icons: {
     icon: "/logo3.png",
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Muhammad Bilal - Frontend Developer",
-    description: "Portfolio of Muhammad Bilal",
-    url: "https://whereisbilal.vercel.app",
-    siteName: "Muhammad Bilal Portfolio",
+    title: "Bilal Usman",
+    description: "Portfolio of Bilal Usman",
+    url: "https://iambilalusman.vercel.app",
+    siteName: "Bilal Usman Portfolio",
     images: [
       {
         url: "/og-image.png",
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Bilal - Frontend Developer",
-    description: "Portfolio of Muhammad Bilal - Full Stack Developer",
+    title: "Bilal Usman",
+    description: "Portfolio of Bilal Usman - Full Stack Developer",
     images: ["/og-image.png"],
   },
 };
