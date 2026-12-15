@@ -1,4 +1,3 @@
-
 "use client";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -12,9 +11,7 @@ import { faEye, faDownload } from "@fortawesome/free-solid-svg-icons";
 const Hero = () => {
   return (
     <section className="mx-auto w-full max-w-5xl px-5 py-8 font-mono sm:px-6 sm:py-12 md:px-8 md:py-16">
-
       <div className="flex w-full min-w-0 flex-col items-start gap-5 sm:gap-6">
-
         {/* Profile Image */}
         <img
           src="/Home_Img/bg.png"
@@ -24,7 +21,7 @@ const Hero = () => {
 
         {/* Name */}
         <h1 className="whitespace-nowrap text-2xl font-bold leading-tight text-black sm:text-4xl md:text-5xl">
-          Muhammad Bilal
+          Bilal Usman
         </h1>
 
         {/* Role */}
@@ -74,7 +71,6 @@ const Hero = () => {
 
         {/* Resume Buttons */}
         <div className="mt-2 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4">
-
           {/* View Resume */}
           <a
             href="https://iamresume.vercel.app/"
@@ -95,9 +91,7 @@ const Hero = () => {
             <FontAwesomeIcon icon={faDownload} />
             Download Resume
           </a>
-
         </div>
-
       </div>
     </section>
   );
