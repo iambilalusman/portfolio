@@ -84,7 +84,7 @@ const Hero = () => {
 
           {/* Download Resume */}
           <a
-            href="/Muhammad Bilal _ Developer Portfolio.pdf"
+            href="/Bilal Usman.pdf"
             download="Muhammad Bilal _ Developer Portfolio.pdf"
             className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-black px-5 py-3 text-sm text-white transition hover:bg-gray-800 sm:w-auto sm:text-base"
           >
