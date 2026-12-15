@@ -29,6 +29,15 @@ export const projectsData = [
     ],
   },
   {
+    title: "JSProjectForge",
+    description:
+    "A platform featuring beginner-to-advanced web development projects.",
+    image: "/Projects_Img/bg4.png",
+    liveDemo: "https://jsprojectforge.vercel.app/",
+    sourceCode: "https://github.com/iambilalusman/JSProjectForge",
+    techStack: ["Next.js", "TypeScript", "Tailwind", "Firebase", "Framer Motion"],
+  },
+  {
     title: "E-Commerce App (HoodAnix)",
     description:
       "A modern e-commerce application for premium hoodies.",
@@ -43,15 +52,6 @@ export const projectsData = [
       "responsive-design",
       "ecommerce"
     ]
-  },
-  {
-    title: "JSProjectForge",
-    description:
-      "A platform featuring beginner-to-advanced web development projects.",
-    image: "/Projects_Img/bg4.png",
-    liveDemo: "https://jsprojectforge.vercel.app/",
-    sourceCode: "https://github.com/iambilalusman/JSProjectForge",
-    techStack: ["Next.js", "TypeScript", "Tailwind", "Firebase", "Framer Motion"],
   },
   {
     title: "MailVines",
@@ -77,6 +77,15 @@ export const projectsData = [
       "responsive-design",
       "framer-motion"
     ]
+  },
+   {
+    title: "User Management System",
+    description:
+      "React User Management CRUD application using MUI (Material UI), Axios, React Router, and MockAPI.io.",
+    image: "/Projects_Img/bg13.png",
+    liveDemo: "https://manageuserssystem.vercel.app/",
+    sourceCode: "https://github.com/iambilalusman/react-user-management-system",
+    techStack: ["react", "tailwindcss", "react-router", "user-management-system"],
   },
   {
     title: "Villa Website",
